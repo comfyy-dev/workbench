@@ -1,0 +1,12 @@
+# EDA Tool Artefacts
+**/runs/
+**/results/
+*.log
+*.bak
+*-backups/
+_autosave-*
+
+# OS/IDEs
+.DS_Store
+.vscode/
+__pycache__/
