@@ -10,3 +10,6 @@ _autosave-*
 .DS_Store
 .vscode/
 __pycache__/
+
+# Scrap
+/scrap

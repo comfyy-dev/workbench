@@ -1,0 +1,8 @@
+{
+  "DESIGN_NAME": "sdram_controller",
+  "VERILOG_FILES": ["./sdram_controller.v"],
+  "CLOCK_PERIOD": 20,
+  "CLOCK_PORT": "clk",
+  "PNR_SDC_FILE": "./sdram_controller.sdc",
+  "SIGNOFF_SDC_FILE": "./sdram_controller.sdc"
+}
